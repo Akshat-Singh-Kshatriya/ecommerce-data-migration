@@ -1,0 +1,39 @@
+{
+  "source_rows": 1067371,
+  "supplier_rows": 2852,
+  "outcomes": {
+    "charge": 5749,
+    "file_overlap": 22523,
+    "order_line": 1033123,
+    "quarantine": 23,
+    "stock_adjustment": 5953
+  },
+  "overlap_invoices": 1088,
+  "overlap_value_gbp": 377488.45,
+  "loaded": {
+    "products": 6526,
+    "customers": 5940,
+    "orders": 48358,
+    "order_lines": 1033123,
+    "charges": 5749,
+    "stock_adjustments": 5953
+  },
+  "products_ready": 4724,
+  "supplier_products_loaded": 1787,
+  "supplier_rejected": 1065,
+  "checks_passed": 14,
+  "checks_total": 14,
+  "duplicate_pairs_to_review": 162,
+  "duplicate_model": {
+    "known_matches": 585,
+    "known_non_matches": 2340,
+    "threshold": 0.8,
+    "recall": 0.492,
+    "model_precision": 0.906,
+    "text_similarity_precision_at_same_recall": 0.437,
+    "model_average_precision": 0.836,
+    "text_similarity_average_precision": 0.528
+  },
+  "database": "sqlite",
+  "seconds": 32.4
+}

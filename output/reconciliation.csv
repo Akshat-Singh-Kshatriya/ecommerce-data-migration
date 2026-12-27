@@ -1,0 +1,15 @@
+check,expected,actual,difference,passed
+Every source row has one outcome,1067371.0,1067371.0,0.0,True
+Source value = loaded + overlap + quarantined,19287250.57,19287250.57,0.0,True
+Order lines loaded,1033123.0,1033123.0,0.0,True
+Units loaded,10766811.0,10766811.0,0.0,True
+Order line value (GBP),18981261.52,18981261.52,0.0,True
+Charges value (GBP),75911.18,75911.18,0.0,True
+Stock adjustment units,-333298.0,-333298.0,0.0,True
+Orders loaded,48358.0,48358.0,0.0,True
+Customers loaded,5940.0,5940.0,0.0,True
+Products loaded,6526.0,6526.0,0.0,True
+Months with matching value (of 25),25.0,25.0,0.0,True
+Order lines without a product,0.0,0.0,0.0,True
+SKUs differing only by case,0.0,0.0,0.0,True
+Orders with no lines or charges,0.0,0.0,0.0,True

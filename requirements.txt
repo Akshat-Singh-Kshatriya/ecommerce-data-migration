@@ -1,0 +1,13 @@
+pandas>=3.0
+numpy>=2.0
+scipy
+pyarrow
+python-calamine
+openpyxl
+sqlalchemy>=2.0
+psycopg[binary]
+duckdb
+scikit-learn
+rapidfuzz
+streamlit
+pytest

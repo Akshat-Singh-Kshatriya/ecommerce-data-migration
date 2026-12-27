@@ -1,0 +1,12 @@
+{
+  "entity": "products",
+  "approved_by": "Demo reviewer",
+  "columns": {
+    "ean": "code",
+    "name": "product_name",
+    "brand": "brands_tags",
+    "pack_size": "quantity",
+    "stock_qty": null,
+    "category": "categories_en"
+  }
+}

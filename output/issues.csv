@@ -1,0 +1,15 @@
+issue,rows,value_gbp,action,client_decision
+Same invoices delivered in both yearly files,22523,377488.45,Loaded once,No
+Repeated identical lines on one invoice,11812,54228.42,Loaded and flagged,Yes: genuine repeat scans or duplicates?
+Orders with no customer ID,227214,2569366.77,Loaded as guest orders,Yes: is guest checkout expected?
+Stock movements recorded as zero-price sales,5953,0.0,Moved to stock adjustments,No
+"Postage, fees, discounts and vouchers listed as products",5749,75911.18,Moved to charges,No
+SKUs written in mixed upper and lower case,3346,53965.52,Merged to upper case,No
+Countries with no ISO code,871,11515.48,Loaded with a blank country,Yes: supply the country
+Free items on customer orders,61,0.0,Loaded at zero price,No
+"Quarantined: bad debt entry (accounts, not orders)",6,-147614.08,Not loaded,Yes: confirm it can be left out
+Quarantined: test product,17,203.5,Not loaded,Yes: confirm it can be left out
+Supplier feed: missing product name,748,,Not loaded,Yes: ask the supplier for corrected data
+Supplier feed: missing brand,265,,Not loaded,Yes: ask the supplier for corrected data
+Supplier feed: invalid barcode,52,,Not loaded,Yes: ask the supplier for corrected data
+SKUs sold under more than one name,596,,Most used name kept,Yes: spot-check the names

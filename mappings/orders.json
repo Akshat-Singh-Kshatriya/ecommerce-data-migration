@@ -1,0 +1,14 @@
+{
+  "entity": "orders",
+  "approved_by": "Demo reviewer",
+  "columns": {
+    "order_no": "Invoice",
+    "sku": "StockCode",
+    "name": "Description",
+    "qty": "Quantity",
+    "order_date": "InvoiceDate",
+    "unit_price": "Price",
+    "customer_id": "Customer ID",
+    "country": "Country"
+  }
+}
